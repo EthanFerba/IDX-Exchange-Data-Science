@@ -1,8 +1,8 @@
 # Expanded Model Evaluation — R², MAPE, MdAPE, and Price Bands
 
-[← Project overview](../README.md) | [Previous: XGBoost modeling](../06_advanced_models/README.md)
+[← Project overview](../README.md) | [Previous: XGBoost modeling](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Advanced%20Models/README.md)
 
-**Notebook:** [`6_evaluation.ipynb`](6_evaluation.ipynb)  
+**Notebook:** [`6_evaluation.ipynb`](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Evaluation%20Expansion/6_evaluation.ipynb)  
 **Assignment stage:** Week 8 — Evaluation Expansion (Phase 7 in this repository)  
 **Prediction target:** `ClosePrice` in US dollars  
 **Inputs:** `Completedf.csv` by default; optionally `Completedf_engineered.csv`  
@@ -29,7 +29,7 @@ The model families are the same as in the earlier phases, but the new evaluation
 
 ## Setup and required input
 
-1. Open [`6_evaluation.ipynb`](6_evaluation.ipynb) with Python 3 in Jupyter or Google Colab.
+1. Open [`6_evaluation.ipynb`](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Evaluation%20Expansion/6_evaluation.ipynb) with Python 3 in Jupyter or Google Colab.
 2. Install packages if necessary: `pip install pandas numpy scikit-learn matplotlib xgboost jupyter`.
 3. Obtain an authorized copy of the final cleaned data (`Completedf.csv`) or the engineered district dataset (`Completedf_engineered.csv`). **Neither is included in this public repository package.**
 4. Put the CSV in the working directory used by the notebook, or change `DATA_FILE` to its full path. In Colab, the notebook can prompt for an upload when a file is missing.
