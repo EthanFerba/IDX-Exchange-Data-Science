@@ -3,7 +3,7 @@
 [← Project overview](../README.md) | [Next: Expanded Model Evaluation](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Evaluation%20Expansion/README.md)
 
 
-**Notebook:** [`GxBoost.ipynb`](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Advanced%20Models/GxBoost.ipynb)  
+**Notebook:** [`GxBoost.ipynb`](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Evaluation%20Expansion/README.md)  
 **Assignment stage:** Week 7 — Advanced Models (Phase 6 of this repository)  
 **Input:** `Completedf_engineered.csv` (prepared IDX/CRMLS real-estate data with engineered school-district features)  
 **Prediction target:** `ClosePrice` (US dollars)  
