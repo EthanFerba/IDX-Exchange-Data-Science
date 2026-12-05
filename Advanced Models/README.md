@@ -1,9 +1,9 @@
 # Advanced Regression Models — XGBoost
 
-[← Project overview](../README.md) | [Next: Expanded Model Evaluation](../07_evaluation/README.md)
+[← Project overview](../README.md) | [Next: Expanded Model Evaluation]([../07_evaluation/README.md](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Evaluation%20Expansion/README.md))
 
 
-**Notebook:** [`GxBoost.ipynb`](GxBoost.ipynb)  
+**Notebook:** [`GxBoost.ipynb`](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Advanced%20Models/GxBoost.ipynb)  
 **Assignment stage:** Week 7 — Advanced Models (Phase 6 of this repository)  
 **Input:** `Completedf_engineered.csv` (prepared IDX/CRMLS real-estate data with engineered school-district features)  
 **Prediction target:** `ClosePrice` (US dollars)  
