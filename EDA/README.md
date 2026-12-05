@@ -3,7 +3,7 @@
 [← Project overview](../README.md) | [Next: Data Cleaning and Preparation]([Preprocessing Phase](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Preprocessing%20Phase/README.md))
 
 
-**Notebook:** [`EDA_Phase.ipynb`](EDA_Phase.ipynb)  
+**Notebook:** [`EDA_Phase.ipynb`](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/EDA/EDA_Phase.ipynb)  
 **Project phase:** Week 2 — Data Exploration  
 **Data source:** IDX / CRMLS sold-property extracts  
 **Primary target variable:** `ClosePrice`
