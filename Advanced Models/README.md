@@ -1,6 +1,6 @@
 # Advanced Regression Models — XGBoost
 
-[← Project overview](../README.md) | [Next: Expanded Model Evaluation]([../07_evaluation/README.md](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Evaluation%20Expansion/README.md))
+[← Project overview](../README.md) | [Next: Expanded Model Evaluation](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Evaluation%20Expansion/README.md)
 
 
 **Notebook:** [`GxBoost.ipynb`](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Advanced%20Models/GxBoost.ipynb)  
