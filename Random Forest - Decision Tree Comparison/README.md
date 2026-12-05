@@ -1,9 +1,9 @@
 # Model Comparison — Linear Regression, Decision Tree, and Random Forest
 
-[← Project overview](../README.md) | [Next: Feature Engineering and School Districts](../05_feature_engineering/README.md)
+[← Project overview](../README.md) | [Next: Feature Engineering and School Districts](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Feature%20Engineering/README.md)
 
 
-**Notebook:** [`Base_Compare (1).ipynb`](Base_Compare%20%281%29.ipynb)  
+**Notebook:** [`Base_Compare (1).ipynb`](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Feature%20Engineering/Feature_eng.ipynb)  
 **Project phase:** Phase 4 — Model comparison and model-behavior analysis  
 **Source data:** Prepared IDX / CRMLS residential single-family sales records from [Phase 2](../02_data_cleaning/README.md)  
 **Prediction target:** `ClosePrice` (sale price in dollars)  
@@ -12,7 +12,7 @@
 
 ## 1. Project objective
 
-This notebook builds on the [Linear Regression baseline](../03_baseline_model/README.md) by testing two nonlinear approaches: `DecisionTreeRegressor` and `RandomForestRegressor`. The goal is to determine whether these methods better capture relationships between property characteristics and closing prices, compare their R² scores with the baseline, and describe how their behavior differs.
+This notebook builds on the [Linear Regression baseline](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Linear%20Model/README.md) by testing two nonlinear approaches: `DecisionTreeRegressor` and `RandomForestRegressor`. The goal is to determine whether these methods better capture relationships between property characteristics and closing prices, compare their R² scores with the baseline, and describe how their behavior differs.
 
 The assigned objectives are to:
 
