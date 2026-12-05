@@ -1,9 +1,9 @@
 # Feature Engineering — Property Attributes and California School District Geography
 
-[← Project overview](../README.md) | [Next: Advanced Modeling with XGBoost](../06_advanced_models/README.md)
+[← Project overview](../README.md) | [Next: Advanced Modeling with XGBoost](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Advanced%20Models/README.md)
 
 
-**Notebook:** [`Feature_eng.ipynb`](Feature_eng.ipynb)  
+**Notebook:** [`Feature_eng.ipynb`](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Feature%20Engineering/Feature_eng.ipynb)  
 **Project stage:** Phase 5 in this repository / Week 6 of the assignment  
 **Source transactions:** Prepared IDX/CRMLS California residential, single-family sales from [Phase 2](../02_data_cleaning/README.md)  
 **External geographic source:** [California School District Areas 2024–25, California Department of Education (ZIP shapefile)](https://data.ca.gov/dataset/california-school-district-areas-2024-25/resource/7dfaf005-58eb-45db-93b1-7aff091b2172)  
@@ -188,7 +188,7 @@ The notebook first reruns models using the original prepared data, then creates 
 - **Decision Tree:** depths `[3, 5, 7, 11]` and four windows, best **R² = 0.673584** at **6 months**, `max_depth=11`.
 - **Random Forest:** `n_estimators=[50,100,200]`, `max_depth=11`, and four windows, best **R² = 0.777501** at **12 months**, `n_estimators=200` (identified from the printed run summaries).
 
-**Why this original forest differs from Phase 4:** The [Phase 4](../04_model_comparison/README.md) forest sweep also tried **150 and 300 trees** and found a higher **R² = 0.778343** using **24 months, 150 trees, depth 11**. The `0.777501` value is the best original-feature forest in this **new notebook's smaller search**, and is the value its final chart uses. These two runs should not be described as contradictory results.
+**Why this original forest differs from Phase 4:** The [Phase 4](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Random%20Forest%20-%20Decision%20Tree%20Comparison/README.md) forest sweep also tried **150 and 300 trees** and found a higher **R² = 0.778343** using **24 months, 150 trees, depth 11**. The `0.777501` value is the best original-feature forest in this **new notebook's smaller search**, and is the value its final chart uses. These two runs should not be described as contradictory results.
 
 ### Models evaluated on engineered features
 
@@ -321,8 +321,8 @@ This phase expands a prepared 46-column real estate dataset by engineering prope
 
 ### Documentation references
 
-- [Exploratory analysis — Phase 1](../01_exploration/README.md)
-- [Data cleaning and preprocessing — Phase 2](../02_data_cleaning/README.md)
-- [Baseline Linear Regression — Phase 3](../03_baseline_model/README.md)
-- [Decision Tree / Random Forest comparison — Phase 4](../04_model_comparison/README.md)
+- [Exploratory analysis — Phase 1](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/EDA/README.md)
+- [Data cleaning and preprocessing — Phase 2](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Preprocessing%20Phase/README.md)
+- [Baseline Linear Regression — Phase 3](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Linear%20Model/README.md)
+- [Decision Tree / Random Forest comparison — Phase 4](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Random%20Forest%20-%20Decision%20Tree%20Comparison/README.md)
 - [California School District Areas 2024–25 (official dataset)](https://data.ca.gov/@california-department-of-education/california-school-district-areas-2024-25)
