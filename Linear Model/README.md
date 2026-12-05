@@ -1,9 +1,9 @@
 # Baseline Linear Regression Model — California Residential Sales
 
-[← Project overview](../README.md) | [Next: Decision Tree and Random Forest Comparison](../04_model_comparison/README.md)
+[← Project overview](../README.md) | [Next: Decision Tree and Random Forest Comparison](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Random%20Forest%20-%20Decision%20Tree%20Comparison/README.md)
 
 
-**Notebook:** [`First_Modelp2.ipynb`](First_Modelp2.ipynb)  
+**Notebook:** [`First_Modelp2.ipynb`](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Linear%20Model/First_Modelp2.ipynb)  
 **Project phase:** Phase 3 — Baseline model development and evaluation  
 **Data source:** Cleaned IDX / CRMLS residential single-family sales data from the [data cleaning phase](../02_data_cleaning/README.md)  
 **Prediction target:** `ClosePrice`  
