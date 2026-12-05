@@ -118,4 +118,4 @@ IDX_Real_Estate_Prediction_Repository/
 
 This is an exploratory research workflow, not a deployed home appraisal service. Historical model selection sometimes used the same held-out month for tuning and reporting, input dataset versions differed across phases, and some source-field transformations may need adjustment to avoid leakage. Improving the project would mean using **consistent feature pipelines**, training-only learned transformations, chronological cross-validation, and a genuinely unseen final test month. Errors should be reported both overall and by geography and price band to identify uneven model behavior.
 
-**Navigation:** Start with [Phase 1 — Exploratory Data Analysis](01_exploration/README.md), or skip to the [final evaluation methodology](07_evaluation/README.md).
+**Navigation:** Start with [Phase 1 — Exploratory Data Analysis](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/EDA/README.md), or skip to the [final evaluation methodology](https://github.com/EthanFerba/IDX-Exchange-Data-Science/blob/main/Evaluation%20Expansion/README.md).
